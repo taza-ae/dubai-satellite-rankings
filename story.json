@@ -1,0 +1,66 @@
+{
+  "id": "green-and-bright",
+  "category": "Satellite lab",
+  "title": "One extra rank doubles the overlap on two Dubai maps",
+  "dek": "Take Dubai’s 100 greenest squares and the 100 brightest at night. The lists share two squares. Include rank 101 and they share four, even though the satellite readings stay the same.",
+  "period": "2022–2024",
+  "stat": "2 → 4",
+  "unit": "squares on both lists when the rank limit moves from 100 to 101",
+  "alt": "Dubai grid with 98 cells on the vegetation list alone, 98 on the night light list alone and two on both. Two more qualify at rank 101.",
+  "caption": "A and B mark the only squares in both top 100s for mapped vegetation and nighttime radiance. Both rankings use medians of the three annual values from 2022 through 2024.",
+  "question": "What happens if you move the cutoff by one place?",
+  "sections": [
+    {
+      "title": "Two very different ways to miss the list",
+      "paragraphs": [
+        "Square E327N2789 ranked 49th for vegetation. From space at night it was almost bright enough to qualify a second time. Its median radiance was 120.7 nW/cm²/sr. The hundredth brightest square measured 120.8.",
+        "Square E329N2791 had the opposite problem. It ranked 50th at night. By day, the Landsat map showed 42.75 hectares of vegetation, just 0.18 hectares short of the cutoff. That gap is the area of two Landsat pixels. It is small enough that choices in the mapping method could matter.",
+        "The two squares were roughly 2.8 km apart, measured between grid centres. Each came 101st on the list it missed. Move the cutoff one place and both appear in the overlap. One lies immediately east of the square marked A in the graphic. The other sits one kilometre west and two south of A."
+      ]
+    },
+    {
+      "title": "Why 101 gives you 102",
+      "paragraphs": [
+        "Two squares share the vegetation reading of 42.75 hectares. Both rank 101st, so the longer vegetation list has 102 entries. Just one of those tied squares is bright enough to appear on the other list. The night list has 101 entries.",
+        "At rank 100, there are no ties across either cutoff. That small overlap alone tells us little about how vegetation and radiance vary together across Dubai. As a scale check, two independently drawn sets of 100 squares from 3,709 would share about 2.7 on average. Actual neighbouring squares share geography. This simple comparison is no test of statistical significance."
+      ]
+    },
+    {
+      "title": "Give the maps more room",
+      "paragraphs": [
+        "The downloadable table also shows rank 371, about one tenth of the grid. At that cutoff, 85 squares appear on both lists. Or keep the original rankings and ask a different question. Within the 100 greenest squares, 12 either make the night list themselves or touch a square that does, counting corners.",
+        "A square can contain a garden at one end and a brightly lit road at the other. Sharing a square cannot tell us whether the garden itself is lit, whether anyone can visit it or how dark the sky looks from the ground."
+      ]
+    }
+  ],
+  "method": "We aligned two Taza datasets by square ID and checked all 5,226 centres and coverage estimates. The grid covers the Dubai study region in UTM zone 40N and excludes Hatta. We kept 3,709 squares with at least 95 hectares of estimated coverage and at least 90% land. Each square counts once.",
+  "check": "Using the mean of the three annual readings instead of their median gives the same two shared squares at rank 100. Ranking mapped vegetation as a share of estimated coverage also keeps those two. Using only squares with 100% sampled land leaves 3,687 squares and gives four matches at rank 100.",
+  "limits": "The maps compare different measurements at different resolutions. Vegetation includes crops and private gardens. VIIRS records radiance from space and light can spread between grid squares. The annual night composite and dry season vegetation map cover different months.",
+  "credit": "Taza Research, dubai-from-space and dubai-night-lights. Landsat imagery courtesy of the U.S. Geological Survey. VIIRS VNL V2 by the Earth Observation Group, Colorado School of Mines, via WorldPop and OpenLandMap. Region selection via geoBoundaries and © OpenStreetMap contributors. Rankings and graphics by Taza Research.",
+  "sources": [
+    {
+      "name": "Dubai from space v1.0.3",
+      "url": "https://doi.org/10.5281/zenodo.25601561"
+    },
+    {
+      "name": "Dubai night lights v1.1.1",
+      "url": "https://doi.org/10.5281/zenodo.25604605"
+    },
+    {
+      "name": "EOG VIIRS annual composites",
+      "url": "https://doi.org/10.3390/rs13050922"
+    },
+    {
+      "name": "WorldPop",
+      "url": "https://doi.org/10.5258/SOTON/WP00772"
+    },
+    {
+      "name": "OpenLandMap",
+      "url": "https://doi.org/10.5281/zenodo.17294744"
+    },
+    {
+      "name": "Dubai Satellite Atlas v1.0.0",
+      "url": "https://doi.org/10.5281/zenodo.25679186"
+    }
+  ]
+}

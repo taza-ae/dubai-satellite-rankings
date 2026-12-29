@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite this dataset and credit the satellite providers in NOTICE.md."
+title: "Dubai satellite rankings of vegetation and night lights, 2022–2024"
+type: dataset
+authors:
+  - name: "Taza Research"
+    website: "https://taza.ae/research/"
+version: "1.0.0"
+url: "https://taza.ae/research/satellite/green-and-bright/"
+repository-code: "https://github.com/taza-ae/dubai-satellite-rankings"
+abstract: "Taza Research compared the ranks of mapped vegetation and nighttime radiance in 3,709 squares across Dubai, excluding Hatta. The intersection of the top 100 lists contains two squares. Allowing rank 101 adds two more. Seven scenarios test alternative dates, summary statistics and geographic filters."
+license: CC-BY-4.0
+keywords: ["Dubai", "United Arab Emirates", "Taza Research", "remote sensing", "Landsat", "VIIRS", "vegetation", "night lights", "rank sensitivity"]

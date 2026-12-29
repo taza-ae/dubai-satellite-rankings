@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>@@title@@ | Taza Research</title>
+<meta name="description" content="@@dek@@">
+<link rel="canonical" href="@@url@@">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Taza Research">
+<meta property="og:title" content="@@title@@"><meta property="og:description" content="@@dek@@">
+<meta property="og:url" content="@@url@@"><meta property="og:image" content="@@url@@main.png">
+<meta property="og:image:width" content="2400"><meta property="og:image:height" content="2030">
+<meta property="og:image:alt" content="@@alt@@"><meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">@@schema@@</script>
+<style>
+[hidden]{display:none!important}button:disabled{opacity:.72;cursor:default}*{box-sizing:border-box}html{--ink:#0E2A33;--green:#00776F;--rust:#AF3915;--sky:#3747A4;--muted:#46616B;--pale:#eff6f5;--line:#c8d8d6;scroll-behavior:smooth}
+body{margin:0 auto;background:white;color:var(--ink);font:18px/1.54 "Helvetica Neue",Arial,sans-serif;font-variant-numeric:tabular-nums}
+a{color:#00655c;text-underline-offset:4px}a:hover{color:var(--rust)}:focus-visible{outline:3px solid var(--sky);outline-offset:4px}
+header{background:var(--ink)}header a{display:block;max-width:1200px;margin:auto}header svg{width:100%;height:auto}
+main,footer{max-width:1200px;margin:auto;padding:0 4.1%}
+@media(min-width:1200px){main,footer{padding:0 48px}}
+nav,.links,.tags{display:flex;gap:10px 23px;flex-wrap:wrap;align-items:center}nav{padding:19px 0;border-bottom:1px solid var(--line);justify-content:space-between;font-size:16px}nav a{text-decoration:none}nav a:first-child{font-weight:700}
+.hero{padding:37px 0 25px}.kicker{color:var(--rust);font-size:14px;font-weight:730;text-transform:uppercase;letter-spacing:.11em}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(35px,5.45vw,67px);letter-spacing:-.045em;line-height:1.035;max-width:1030px;margin:14px 0 17px;text-wrap:balance}
+h2{font-size:clamp(27px,3.2vw,37px);line-height:1.12;letter-spacing:-.027em;margin:34px 0 15px;text-wrap:balance}
+h3{font-size:23px;line-height:1.2;letter-spacing:-.022em}
+.hero p{font-size:clamp(19px,2.25vw,26px);line-height:1.36;max-width:880px;color:var(--muted)}.toolbar{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:0 0 16px;flex-wrap:wrap}.toolbar p{color:var(--muted);font-size:16px}
+.lab{border-block:1px solid var(--line);padding:23px 0 19px}.lab-grid{display:grid;grid-template-columns:1.18fr 1fr;gap:3.2%;align-items:start}
+.map{position:relative;border-radius:16px;overflow:hidden;background:#f0f6f5}.map canvas{width:100%;display:block;height:auto;cursor:crosshair}.key{display:flex;flex-wrap:wrap;list-style:none;margin:12px 0 0;padding:0;gap:4px 18px;font-size:15px;font-weight:540}
+.key li{display:inline-flex;align-items:center;gap:7px}.key li:before{content:'';width:12px;height:12px;background:var(--green);border-radius:1px}.key li:nth-child(2):before{background:#E86832;border-radius:50%}.key li:nth-child(3):before{background:var(--sky);transform:rotate(45deg);width:10px;height:10px}.key li:last-child:before{background:#ccdcd9}
+.controls{display:flex;flex-direction:column;gap:16px}
+label{font-size:16px;font-weight:660;color:var(--muted)}select,input,button{font:inherit;color:inherit}
+select{display:block;width:100%;background:white;border:1px solid #9eb8b4;padding:12px 34px 12px 13px;font:550 17px "Helvetica Neue",Arial,sans-serif;border-radius:8px;margin-top:6px;color:var(--ink)}
+button,.download{border:1px solid #b6ceca;background:white;color:#0E4845;font-weight:640;font-size:16px;border-radius:7px;padding:9px 13px;cursor:pointer;text-decoration:none;line-height:1.3}
+button:hover,.download:hover{background:var(--pale);color:var(--ink)}
+button[aria-pressed=true],.download.primary{background:var(--ink);border-color:var(--ink);color:white}
+.srange{display:flex;justify-content:space-between;align-items:center}.srange output{color:var(--green);font-size:26px;font-weight:740}
+#limit{accent-color:var(--green);display:block;width:100%;margin:3px 0 9px;min-height:25px;cursor:pointer}.picks{display:grid;grid-template-columns:repeat(5,1fr);gap:7px}.picks button{padding:8px 0}
+.result{background:var(--pale);padding:16px 20px;border-radius:14px}.result .large{display:block;font-size:clamp(24px,3vw,34px);line-height:1.15;color:var(--sky);font-weight:740;letter-spacing:-.038em;margin-bottom:7px}.result p{font-size:17px;line-height:1.36}.statrows{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:14px;border-top:1px solid #c2d9d6;padding-top:10px}.statrows b{display:block;font-size:22px;font-weight:700;line-height:1.32}.statrows span{display:block;color:var(--muted);font-size:14px}.green{color:var(--green)}.rust{color:var(--rust)}
+#readout{font-size:15px;line-height:1.45;min-height:3em}#readout strong{color:var(--sky)}
+.scan{display:flex;gap:8px}.scan button{flex:1;font-size:15px;padding:8px}
+.small,.caption,figcaption,footer{font-size:15px;line-height:1.5;color:var(--muted)}.small{margin-top:11px}.caption{margin-top:17px}
+.article{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(260px,1fr);gap:6%}.copy p,.method p,.reuse p{margin:13px 0 17px}.copy p{font-size:20px;line-height:1.56}
+.side{padding-top:37px}.sidebar{border:1px solid var(--line);border-radius:14px;padding:20px 19px;margin-bottom:24px}.sidebar .kicker{margin-bottom:10px;font-size:12px}.sidebar p,.sidebar li{font-size:16px;margin-top:12px}.sidebar ol{padding-left:20px;margin:0}.sidebar li{padding-left:4px}
+table{border-collapse:collapse;font-size:16px;width:100%;margin:10px 0}td,th{padding:9px 4px;text-align:right;border-bottom:1px solid var(--line)}td:first-child,th:first-child{text-align:left}
+th{color:var(--muted);font-size:14px}td:last-child{font-weight:740;color:var(--sky)}
+figure{margin:30px 0 24px}figure img{display:block;border:1px solid var(--line);width:100%;height:auto}figcaption{margin:9px 0}
+.method,.reuse{display:grid;grid-template-columns:1fr 1fr;gap:5%;border-top:1px solid var(--line);padding-bottom:16px;font-size:17px}.method h2,.reuse h2{font-size:29px}.reuse{padding-bottom:24px}.links{gap:8px}.links .download{display:inline-block}.sources{padding-left:20px}.sources li{margin:6px 0}.credit{padding:16px;background:var(--pale);border-radius:8px}
+footer{padding-block:23px;border-top:1px solid var(--line)}footer a{font-weight:660}
+.skip{position:absolute;left:10px;top:-200px;background:white;padding:15px;z-index:10}.skip:focus{top:12px}
+@media(max-width:870px){.article,.method,.reuse{grid-template-columns:1fr;gap:0}.side{padding-top:12px;display:grid;grid-template-columns:1fr 1fr;gap:12px}.lab-grid{grid-template-columns:1fr 1fr}.result{padding:13px}.statrows{gap:4px}.controls{gap:11px}nav{font-size:14px}.copy p{font-size:18px}.picks{gap:4px}.toolbar p{font-size:15px}}
+@media(max-width:740px){main,footer{padding-inline:5%}nav{gap:8px}.hero{padding:23px 0 20px}header svg{min-height:43px}.lab-grid,.controls{display:contents}.lab{display:flex;flex-direction:column;gap:13px;padding-top:15px}.toolbar{margin:0;order:0}.ranker{order:1}.result{order:2}.mapbox{order:3}.scan{order:4}#readout{order:5}.measure{order:6}.caption{order:7;margin:0}.key{font-size:14px;margin-top:8px;gap:4px 11px}.side{grid-template-columns:1fr;gap:0}.toolbar p{width:100%}.picks button{padding:10px 0}.kicker{font-size:12px}.toolbar h3{font-size:20px}.result p{font-size:16px}.statrows{margin-top:10px;padding-top:8px}.statrows b{font-size:19px}.caption{font-size:14px}.method h2,.reuse h2{font-size:25px}h2{margin-top:24px}.scan button{min-height:44px}.copy p{font-size:18px}.sidebar{padding:17px}.download{font-size:15px}.links{gap:5px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{.lab,.skip,nav,.links{display:none}.article,.side,.method,.reuse{display:block}figure,.sidebar{break-inside:avoid}}
+.compare{background:#f4f6fc;border-radius:14px;padding:18px 20px;display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:14px;align-items:center;margin:20px 0 0}.compare h3{font-size:20px}.compare p{font-size:15px;line-height:1.35;margin:7px 0 0}.compare button{text-align:left;padding:12px 14px;display:block;font-size:16px;line-height:1.45}.compare button b{display:block;font-size:16px}.compare button span{display:block;font-size:15px;font-weight:500}.compare button span:last-child{font-weight:670;margin-top:5px}.lab .compare button[aria-pressed="true"]{background:#fff;color:#17246c;outline:2px solid var(--sky);outline-offset:-2px}.lab .compare button:focus-visible{outline:3px solid var(--sky);outline-offset:2px}#map{image-rendering:auto}.mapbox{scroll-margin:20px}.compare small{display:block}.compare a{color:var(--sky)}
+@media(max-width:870px){.compare{order:8;grid-template-columns:1fr 1fr;gap:10px;padding:12px}.compare>div{grid-column:1/-1}.compare button{padding:10px}.compare button b{font-size:14px}.compare button span{font-size:13px}}
+@media(max-width:365px){.compare{grid-template-columns:1fr}.compare button{font-size:15px}}
+</style></head>
+<body><a class="skip" href="#content">Skip to the study</a>
+<header><a href="https://taza.ae/research/satellite/" aria-label="Dubai from Orbit, all studies">@@mast@@</a></header>
+<main id="content">
+<nav aria-label="Research"><a href="https://taza.ae/research/satellite/">← Dubai from Orbit</a><div class="links"><a href="#methods">Method</a> · <a href="#download">Data</a> · <a href="main.png" download>Graphic ↓</a></div></nav>
+<div class="hero"><div class="kicker">Satellite lab　 /　 Dubai　 /　 2022–2024</div><h1>@@title@@</h1><p>@@dek@@</p></div>
+<section class="lab" id="lab" aria-label="Compare two satellite rankings" hidden>
+<div class="toolbar"><h3>@@question@@</h3><p>Start at 100. Then try 101.</p></div>
+<div class="lab-grid">
+<div class="mapbox"><div class="map"><canvas id="map" width="1230" height="1170" role="img" aria-describedby="summary" aria-label="Interactive map of the two rankings"></canvas></div>
+<ul class="key" aria-label="Map symbols"><li>Green list only</li><li>Night list only</li><li>Both</li><li>Neither</li></ul>
+<p class="small">Each mark is one square. Tap a square to inspect its values, or use the buttons to explore the shared squares.</p></div>
+<div class="controls">
+<label class="measure">Compare readings<select id="measure">
+<option value="median">2022–24 · Median of three years</option>
+<option value="2022">2022 only</option><option value="2023">2023 only</option><option value="2024">2024 only</option>
+<option value="mean">2022–24 · Mean of three years</option>
+<option value="share">2022–24 · Vegetation share</option>
+<option value="all_land">2022–24 · Full land mask</option></select></label>
+<div class="ranker"><label class="srange" for="limit">Maximum rank <output id="position" for="limit">100</output></label>
+<input type="range" id="limit" min="1" max="200" step="1" value="100">
+<div class="picks"><button data-k="25">25</button><button data-k="50">50</button><button data-k="100">100</button><button data-k="101">101</button><button data-k="200">200</button></div></div>
+<div class="result" id="summary" role="status" aria-live="polite" aria-atomic="true"><strong id="match" class="large"></strong><p id="coverage"></p>
+<div class="statrows"><div><b class="green" id="greenMin"></b><span>Vegetation cutoff</span></div><div><b class="rust" id="lightMin"></b><span>Radiance cutoff · nW/cm²/sr</span></div></div></div>
+<div class="scan"><button id="next">Next shared square</button><button id="reset">Reset</button></div>
+<p id="readout" role="status" aria-live="polite"></p>
+</div></div>
+<div class="compare"><div><h3>Find the two near misses</h3><p>Choose a square to locate it on the map. Then switch between 100 and 101. Each button shows the current ranks.</p></div>
+<button type="button" data-cell="E327N2789"><b>E327N2789</b><span>Green 49 · Night 101</span><span>Green list only</span></button>
+<button type="button" data-cell="E329N2791"><b>E329N2791</b><span>Green 101 · Night 50</span><span>Night list only</span></button></div>
+<p class="caption">The green list ranks estimated vegetation area. The night list ranks radiance seen from space. Ties stay together. The full land mask drops squares with any sea or missing land samples. Vegetation share divides mapped green area by the estimated area sampled within a square. Grid north is up.</p>
+</section>
+<noscript><p>JavaScript is off. The full comparison is shown in the <a href="#graphic">print graphic</a> and both tables below.</p></noscript>
+<div class="article">
+<div class="copy">@@sections@@
+<h2>Why the earlier atlas found 42</h2>
+<p>The <a href="https://taza.ae/research/press/atlas/">Dubai Satellite Atlas</a> asked how many squares it took to account for half the vegetation and half the light signal. Across all 5,226 squares in 2024, it took 236 to cover half the vegetation and 416 to cover half the light. The lists shared 42 squares. Restricting that test to the 3,709 squares used here gives 38.</p>
+<p>This experiment sets a rank limit instead. It uses the median of three years, 2022 to 2024, and ranks night radiance directly. The atlas weights radiance by the area in the study region. Choosing 2024 alone here gives three squares in common at rank 100. A change in the question can produce a different count from the very same year.</p>
+<p><a href="https://github.com/taza-ae/dubai-satellite-atlas/blob/e58eb81aab42435c4e7562f1d2ad7334898f9e82/data/sensitivity.csv">Check the earlier atlas comparisons</a></p></div>
+<aside class="side">
+<div class="sidebar"><div class="kicker">Rank limit · 100</div><h3>Does the year matter?</h3>
+<table><thead><tr><th scope="col">Year</th><th scope="col">Green</th><th scope="col">Night</th><th scope="col">Both</th></tr></thead>
+<tbody>@@yearrows@@</tbody></table>
+<p>Each row counts squares on the two lists and in their intersection. The last row ranks the three annual readings by their median within each square.</p></div>
+<div class="sidebar"><div class="kicker">Try it in a newsroom</div><h3>Can you find the first match?</h3>
+<ol><li>Reset the map and set the rank to 25. Look for a blue diamond.</li><li>Advance the slider one place at a time. When do the lists first share a square?</li><li>Try a single year. Would you keep the same headline?</li></ol>
+<details><summary>Check your answer</summary><p>The first match appears at 33. Square E328N2791 ranks 33rd by vegetation and 16th by night light. The first match in each single year is listed in the comparison table download.</p></details>
+</div></aside></div>
+<figure id="graphic"><a href="main.png"><img width="2400" height="2030" loading="lazy" src="main.png" alt="@@alt@@"></a><figcaption>@@caption@@ <a href="main.svg">Open vector graphic</a></figcaption></figure>
+<section class="method" id="methods">
+<div><h2>How we made the lists</h2><p>@@method@@</p>
+<p>We ranked the medians of annual readings within each square for 2022, 2023 and 2024. A rank is one plus the number of higher readings. Values at the rank limit stay together. Each place on the grid is identified by its southwest corner in kilometres.</p>
+<p>USGS Landsat imagery from May to October supplies the vegetation measure. We count 30 m pixels with a seasonal median vegetation index (NDVI) above 0.20 after masking water. Pixel centres determine which square gets each reading. Counting whole pixels can put a square’s sampled area just above 100 hectares.</p>
+</div>
+<div><h2>What the sensors miss</h2><p>VIIRS annual radiance comes from Earth Observation Group VNL V2.2, via WorldPop for 2022 and 2023 and OpenLandMap for 2024. The latter copy stores whole radiance units before averaging. A difference of 0.1 between grid readings is a feature of this table, well below what we could confidently interpret as a change in lighting on the ground. The source grid averages 100 sample points per square from pixels about 500 m across, with sea counted as zero.</p>
+<p>@@limits@@</p><p>@@check@@</p></div></section>
+<section class="reuse" id="download"><div><h2>Download the evidence</h2>
+<div class="links"><a href="data.csv" class="download primary" download>Comparisons ↓</a><a href="cells.csv" class="download" download>Squares ↓</a><a href="main.png" class="download" download>PNG ↓</a></div>
+<p>The 1,414 comparisons cover ranks 1 to 200, 371 and 742 in seven scenarios. The second CSV gives centres, readings and ranks for all 3,709 eligible squares. Empty ranks identify squares excluded from the full land mask test.</p>
+<p class="small">For automated access to the CSV files and PNG, see the <a href="https://taza.ae/research/press/sources/access.json">file list</a> and <a href="https://taza.ae/terms/#research-feeds">reuse terms</a>. Identify your publication and a contact in the User-Agent header.</p>
+<h3>Sources</h3><ul class="sources">@@sources@@</ul></div>
+<div><h2>Reuse the graphic</h2>
+<p>Share the analysis, graphic and tables under <a href="https://creativecommons.org/licenses/by/4.0/" rel="license">CC BY 4.0</a>. Credit the sources and describe any changes.</p>
+<p class="credit"><a href="@@url@@">@@title@@</a> @@credit@@ <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
+<p class="small">The regional mask uses geoBoundaries and <a href="https://www.openstreetmap.org/copyright">OpenStreetMap under ODbL 1.0</a>. The first two Zenodo records identify the source datasets. Taza Research joined the grids and calculated the ranks for this comparison.</p></div>
+</section></main>
+<footer><a href="https://taza.ae/research/">Taza Research</a>　/　<a href="https://taza.ae/research/satellite/">Dubai from Orbit</a></footer>
+<script>@@script@@</script>
+</body></html>

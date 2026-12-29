@@ -1,0 +1,16 @@
+{
+  "title": "Dubai satellite rankings of vegetation and night lights, 2022–2024",
+  "upload_type": "dataset",
+  "creators": [{"name": "Taza Research", "type": "organizational"}],
+  "version": "v1.0.0",
+  "language": "eng",
+  "license": "cc-by-4.0",
+  "keywords": ["Dubai", "United Arab Emirates", "remote sensing", "Landsat", "VIIRS", "rank sensitivity", "vegetation", "night lights", "spatial overlap", "Taza Research"],
+  "description": "<p>Taza Research ranked mapped vegetation and annual night radiance on 3,709 one-kilometre squares in Dubai, excluding Hatta. The main comparison takes the median of the 2022, 2023 and 2024 readings within each square. Two squares appear in both top 100s. At rank 101 the overlap rises to four, with 102 squares on the vegetation list because of a tie. These are changes in selection. No satellite reading changes between the two tests.</p><p>The release contains 3,709 ranked squares, 1,414 comparisons across seven scenarios, the input grids, a printable graphic, an interactive map and offline verification code. Each ranking retains all tied values at its cutoff. This experiment uses a common rank limit, whereas the earlier Dubai Satellite Atlas compared groups contributing a fixed share of each signal.</p><p><a href=\"https://taza.ae/research/satellite/green-and-bright/\">Open the interactive study</a>. Data and graphics by Taza Research under CC BY 4.0. Code under MIT. Landsat imagery courtesy of the U.S. Geological Survey. VIIRS VNL V2 by the Earth Observation Group, Colorado School of Mines, via WorldPop and OpenLandMap. See NOTICE.md for credits and limitations.</p>",
+  "related_identifiers": [
+    {"identifier":"https://taza.ae/research/satellite/green-and-bright/","relation":"isDescribedBy"},
+    {"identifier":"10.5281/zenodo.25601561","relation":"isDerivedFrom","resource_type":"dataset"},
+    {"identifier":"10.5281/zenodo.25604605","relation":"isDerivedFrom","resource_type":"dataset"},
+    {"identifier":"10.5281/zenodo.25679186","relation":"references","resource_type":"dataset"}
+  ]
+}

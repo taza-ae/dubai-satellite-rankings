@@ -92,4 +92,4 @@ The PNG is 2,400 × 2,030 pixels. Font availability can affect raster bytes. The
 
 ## Credit and use
 
-[Original interactive and editorial graphic](https://taza.ae/research/satellite/green-and-bright/) by Taza Research. Data, map and text under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit the sources and describe changes. The code is under [MIT](LICENSE). See [source editions, licences and attribution](NOTICE.md).
+[Original interactive and editorial graphic](https://taza.ae/research/satellite/green-and-bright/) by [Taza Research (taza.ae)](https://taza.ae/). Data, map and text under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit the sources and describe changes. The code is under [MIT](LICENSE). See [source editions, licences and attribution](NOTICE.md).
